@@ -1,1 +1,1 @@
-Welcome to the hanghae-10e-w6-every-pjec wiki!
+항해10기 e반 week6 4조 프론트엔드 위키
