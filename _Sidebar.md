@@ -1,4 +1,4 @@
-## Plan
+## Project
 
 - ### [와이어프레임](https://www.figma.com/file/S8RYtRrMruzWisojrAIHgR/hang99-w5-study?node-id=0%3A1&t=Br7ME7uJgnQw4WcP-1)
 
