@@ -6,4 +6,4 @@
 
 - ### [Git & Github 컨벤션](https://github.com/pds0309/hanghae-10e-w6-every-pjec/wiki/Git-&-Github-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-- ### [Code 컨벤션]()
+- ### [Code 컨벤션](https://github.com/pds0309/hanghae-10e-w6-every-pjec/wiki/Code-%EC%BB%A8%EB%B2%A4%EC%85%98)
