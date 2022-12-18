@@ -54,9 +54,7 @@ feat: Header Component에 회원 인증 상태 관리 기능 추가
 - maseter: 실제 배포 브랜치(상시유지)
 - dev: 개발용 브랜치(상시유지)
 - feat: 기능 개발 브랜치
-
-<br>
-
+- hotfix: 프로덕션 버그/에러 해결 브랜치
 - `master`, `dev` 브랜치에 직접 작업하지 않기
 
 
