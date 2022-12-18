@@ -75,6 +75,6 @@ feat: Header Component에 회원 인증 상태 관리 기능 추가
 
 - 한 단위의 작업에 대해 브랜치를 만들고 `Pull Request`하기
 
-- 코드리뷰 간략하게 진행
+- 코드리뷰 간략하게 진행 (github가 권장되나 어떤 방식이든 👍 )
 
 - 자신의 `pr`은 자신이 `develop` 브랜치에  `merge` 하기
