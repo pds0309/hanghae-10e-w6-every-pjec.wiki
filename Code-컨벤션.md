@@ -87,3 +87,55 @@
 <br>
 
 폴더는 필요하다면 우선 생성하여 사용하고 추후 리팩터링 대상 
+
+<br>
+
+## Eslint & Prettier
+
+**eslint**
+
+```
+module.exports = {
+  env: {
+    browser: true,
+    node: true,
+    es2020: true,
+    jest: true,
+  },
+  parserOptions: {
+    sourceType: 'module',
+    allowImportExportEverywhere: true,
+  },
+  extends: [
+    'eslint:recommended',
+    'plugin:import/errors',
+    'plugin:import/warnings',
+    'plugin:react/recommended',
+    'prettier',
+  ],
+
+  rules: {
+    'react/react-in-jsx-scope': 'off',
+    'react/prop-types': 'off',
+    'react/jsx-filename-extension': [1, { extensions: ['jsx'] }],
+    'import/no-unresolved': 'off',
+  },
+};
+```
+
+<br>
+
+**prettier**
+
+```
+{
+  "singleQuote": true,
+  "semi": true,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 100,
+  "arrowParens": "avoid",
+  "bracketSpacing": true
+}
+
+```
