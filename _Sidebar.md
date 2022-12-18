@@ -3,7 +3,6 @@
 - ### [와이어프레임](https://www.figma.com/file/S8RYtRrMruzWisojrAIHgR/hang99-w5-study?node-id=0%3A1&t=Br7ME7uJgnQw4WcP-1)
 - ### [API docs](https://www.notion.so/9ecc5856292c435d9bbff0bd20cdfe2d?v=bc61f118e7f44dd39da162b4dfb13407)
 - ### [개발 백로그](https://docs.google.com/spreadsheets/d/1jzTc3vOL9oFTEQuG9U3qJ6lw3sRNsS1sgjaIaRYq6Jk/edit#gid=0)
-- ### [Simple 체크리스트]()
 
 ## Rule
 
