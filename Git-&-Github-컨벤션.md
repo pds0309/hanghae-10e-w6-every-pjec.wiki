@@ -77,4 +77,6 @@ feat: Header Component에 회원 인증 상태 관리 기능 추가
 
 - 코드리뷰 간략하게 진행 (github가 권장되나 어떤 방식이든 👍 )
 
+- 수정사항이 있다면 반영 후 push => 재리뷰
+
 - 자신의 `pr`은 자신이 `develop` 브랜치에  `merge` 하기
