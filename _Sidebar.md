@@ -15,4 +15,4 @@
 
 ## 학습 & 트러블 슈팅일지
 
-- ### [예시임 클릭하지마셈](링크)
+- ### [json-server ID](https://velog.io/@heayounchoi/221217-%ED%95%AD%ED%95%B499-41%EC%9D%BC%EC%B0%A8-%EB%AF%B8%EB%8B%88-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91)
