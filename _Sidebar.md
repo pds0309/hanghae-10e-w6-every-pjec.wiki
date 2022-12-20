@@ -22,3 +22,4 @@
 ## 일일 할일 목록 체크리스트
 
 - ### [2022-12-19](https://github.com/pds0309/hanghae-10e-w6-every-pjec/wiki/%ED%95%A0%EC%9D%BC---2022-12-19)
+- ### [2022-12-20]()
